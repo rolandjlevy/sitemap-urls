@@ -1,0 +1,16 @@
+{
+  "name": "xml-scraper",
+  "version": "1.0.0",
+  "description": "A Node.js script to fetch and parse XML.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "node-fetch": "^3.0.0",
+    "xml2js": "^0.6.0"
+  },
+  "author": "",
+  "license": "ISC"
+}
